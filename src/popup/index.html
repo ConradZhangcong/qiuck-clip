@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Clip</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1 class="logo">Quick Clip</h1>
+        <button type="button" id="btn-new" class="btn btn-primary" title="新建备忘">+ 新建</button>
+      </header>
+
+      <div class="layout">
+        <aside class="sidebar">
+          <ul id="note-list" class="note-list" role="listbox" aria-label="备忘列表"></ul>
+        </aside>
+
+        <main class="editor-panel">
+          <div class="editor-toolbar">
+            <button type="button" id="btn-pin" class="btn btn-ghost" title="置顶">📌</button>
+            <button type="button" id="btn-delete" class="btn btn-ghost btn-danger" title="删除">删除</button>
+            <span id="save-status" class="save-status" aria-live="polite">已保存</span>
+          </div>
+          <textarea
+            id="editor"
+            class="editor"
+            placeholder="写下你的备忘…"
+            spellcheck="false"
+            aria-label="备忘内容"
+          ></textarea>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

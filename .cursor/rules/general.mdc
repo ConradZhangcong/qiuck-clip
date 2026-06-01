@@ -1,0 +1,16 @@
+---
+description: 通用开发规范
+alwaysApply: true
+---
+
+# 通用规范
+
+- 使用有意义的命名，避免 tmp/data/obj 等
+- 不留死代码和调试 console.log
+- 错误必须处理，禁止空 catch
+- 完成后更新 MEMORY.md
+
+# 扩展开发
+
+- 权限最小化，新增权限需在 ADR 中说明理由
+- Popup 保持轻量，避免引入重型框架

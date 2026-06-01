@@ -1,0 +1,19 @@
+{
+  "name": "quick-clip",
+  "version": "0.1.0",
+  "private": true,
+  "description": "轻量浏览器备忘录插件 — 随时记录、自动保存",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch --mode development",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.31",
+    "@types/chrome": "^0.0.287",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  }
+}

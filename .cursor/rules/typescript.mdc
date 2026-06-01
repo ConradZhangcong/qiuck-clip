@@ -1,0 +1,12 @@
+---
+description: TypeScript 编码规范
+globs: "**/*.ts"
+alwaysApply: false
+---
+
+# TypeScript 规范
+
+- 不使用 any，用 unknown + 类型守卫
+- async 函数需 try/catch 或向上抛出
+- 导出函数需 JSDoc
+- interface 优先于 type（联合类型除外）
