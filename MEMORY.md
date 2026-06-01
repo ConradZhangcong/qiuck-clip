@@ -23,6 +23,7 @@
 - [2026-06-01] 初始化项目脚手架（Vite + CRX + TypeScript）
 - [2026-06-01] 实现 popup 多备忘 UI 与 chrome.storage 存储层
 - [2026-06-01] 添加 AI 协作文档（AGENTS.md、ROADMAP.md 等）
+- [2026-06-01] 记录方式一 Zip 分发：`docs/DEPLOY.md`、`npm run package`、Skill `extension-zip-distribute`
 
 ---
 

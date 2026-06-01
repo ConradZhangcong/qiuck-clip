@@ -29,7 +29,15 @@ npm run dev
 npm run build
 ```
 
-## 加载到浏览器
+## 发布给别人（小范围分享）
+
+```bash
+npm run package
+```
+
+生成 `releases/quick-clip-v{version}.zip`，将 zip 与安装说明发给用户。完整流程见 [docs/DEPLOY.md](docs/DEPLOY.md)。
+
+## 加载到浏览器（本地开发）
 
 ### Chrome / Edge
 

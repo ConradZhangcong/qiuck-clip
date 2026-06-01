@@ -67,4 +67,6 @@ Quick Clip 是一款轻量浏览器备忘录扩展，通过 popup 面板快速�
 | 当前进度 | `MEMORY.md` |
 | 阶段目标 | `ROADMAP.md` |
 | 架构说明 | `docs/ARCHITECTURE.md` |
+| 发布分发 | `docs/DEPLOY.md` |
+| Zip 打包 Skill | `.cursor/skills/extension-zip-distribute/SKILL.md` |
 | 技术决策 | `docs/decisions/` |

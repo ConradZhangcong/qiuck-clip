@@ -7,6 +7,7 @@
   "scripts": {
     "dev": "vite build --watch --mode development",
     "build": "tsc && vite build",
+    "package": "bash scripts/package.sh",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },
